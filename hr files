@@ -1,0 +1,60 @@
+Company/
+├─ Human Resources/
+│  ├─ HR Index/
+│  │  └─ HR_Index.xlsx
+│  ├─ Employees/
+│  │  ├─ Bob Brick/
+│  │  │  ├─ 01_Employment_Contract/
+│  │  │  ├─ 02_Personal_Details/
+│  │  │  ├─ 03_Payroll/
+│  │  │  ├─ 04_Performance_Reviews/
+│  │  │  ├─ 05_Warnings_Disciplinary/
+│  │  │  ├─ 06_Complaints_Investigations/
+│  │  │  ├─ 07_Leave/
+│  │  │  ├─ 08_Training/
+│  │  │  ├─ 09_Suspension_StandDown/
+│  │  │  └─ 10_Termination_Exit/
+│  │  └─ TEMPLATE_Employee_Name/
+│  ├─ Recruitment/
+│  │  ├─ Job_Descriptions/
+│  │  ├─ Advertisements/
+│  │  ├─ Applications/
+│  │  └─ Interview_Notes/
+│  ├─ Policies_Procedures/
+│  │  ├─ Code_of_Conduct/
+│  │  ├─ WHS/
+│  │  ├─ Anti_Harassment/
+│  │  ├─ Leave_Policy/
+│  │  └─ IT_Usage/
+│  ├─ WHS/
+│  │  ├─ Incidents/
+│  │  ├─ Risk_Assessments/
+│  │  └─ Training/
+│  └─ Compliance/
+│     ├─ Fair_Work/
+│     ├─ Audits/
+│     └─ Legal_Correspondence/
+│
+├─ Finance_Treasury/
+│  ├─ Budgets/
+│  ├─ Payroll_Reports/
+│  ├─ Invoices/
+│  ├─ Expenses/
+│  └─ Tax_BAS/
+│
+├─ Management_Administration/
+│  ├─ Board/
+│  ├─ Meeting_Minutes/
+│  ├─ Reports/
+│  └─ Approvals/
+│
+├─ Warehouse_Operations/
+│  ├─ Inventory/
+│  ├─ Deliveries/
+│  ├─ Suppliers/
+│  └─ Safety/
+│
+└─ IT_Systems/
+   ├─ Access_Controls/
+   ├─ Software_Licences/
+   └─ Backups/
